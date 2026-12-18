@@ -59,7 +59,7 @@ You can download the latest compiled executable from the [Releases](../../releas
 Compatibility: Windows (x86 / x64)
 
 ## 🌐 Demo Page
-The repository includes a simple web page located in the `demo page/` directory, designed for testing the clicker bridge in action.
+The repository includes a [simple web page](https://vladnzv.github.io/clickerlite-bridge/) located in the `demo page/` directory, designed for testing the clicker bridge in action.
 
 **How it works:**
 1. Open the `index.html` file from the `demo page` folder in any web browser.
